@@ -12,3 +12,9 @@
 - Hit "Key is invalid" when pasting the public key. Cause: line breaks from terminal wrapping.
 - First commit and push to GitHub.
 - Learned: the push URL must be the SSH form (git@github.com:...), not HTTPS.
+
+## Day 3
+- Installed moto[server] and started a local mock AWS server on port 5000
+- Pointed boto3 at the mock with endpoint_url and dummy credentials.
+- Created anf listed an S3 bucket against the mock
+- Learned: "Pipe to stdout was broken" from head is harmless, and the command is moto_server (underscore).
